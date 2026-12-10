@@ -17,12 +17,12 @@ const elements = {
 
 // Массив с путями к фотографиям
 const images = [
-    '../src/photo1.jpg',
-    '../src/photo2.jpg',
-    '../src/photo3.jpg',
-    '../src/photo4.jpg',
-    '../src/photo5.jpg',
-    '../src/photo6.jpg'
+    'src/photo1.jpg',
+    'src/photo2.jpg',
+    'src/photo3.jpg',
+    'src/photo4.jpg',
+    'src/photo5.jpg',
+    'src/photo6.jpg'
 ];
 let currentIndex = 0;
 
