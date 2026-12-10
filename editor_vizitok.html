@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/common.css?v=2">
+    <link rel="stylesheet" href="css/editor_vizitok.css?v=2">
+    <script src="../js/editor_vizitok.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/konva@9.0.0/konva.min.js"></script>
+    <!--<link rel="stylesheet" type="text/css" href="./cards.css">-->
+    <link rel="stylesheet" type="text/css" href="./components/Bootstrap/bootstrap.min.css">
+    <title>Конструктор визиток</title>
+    <style>
+        
+    </style>
+</head>
+<body>
+    <div class="designer-container">
+        <h1>Конструктор визиток</h1>
+        <a href="/" style="
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #0066cc;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    margin-bottom: 10px;
+"
+           onmouseover="this.style.backgroundColor='#004a99';"
+           onmouseout="this.style.backgroundColor='#0066cc';">
+            Вернуться на главную
+        </a>
+        <div class="instructions">
+            <p>1. Загрузите ваше изображение</p>
+            <p>2. Перетащите его на визитку</p>
+            <p>3. Добавьте текст</p>
+            <p>4. Настройте размер и позицию </p>
+            <p>5. Сохраните готовый дизайн</p>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="card mb-4">
+                        <div id="card-designer-front" class="card-body"></div>
+                        <div id="card-designer-back" class="card-body" style="display: none;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="controls-wrapper">
+            <div class="controls">
+
+                <div class="control-row">
+                    <button id="bg-image-button" class="control-btn">Изображение</button>
+                    <button id="bg-color-button" class="control-btn">Цвет фона</button>
+                </div>
+
+
+                <div class="control-row">
+                    <input type="text" id="custom-text-input" class="text-input" placeholder="Введите текст">
+                    <select id="font-selector" class="font-select">
+                        <option value="Arial">Arial</option>
+                        <option value="Times New Roman">Times New Roman</option>
+                        <option value="Verdana">Verdana</option>
+                        <option value="Courier New">Courier New</option>
+                        <option value="Georgia">Georgia</option>
+                    </select>
+                    <button id="add-text-button" class="control-btn">Добавить</button>
+                </div>
+
+
+                <div class="control-row">
+                    <button id="toggle-side-button" class="control-btn secondary">Показать обратную сторону</button>
+                    <button id="download-button" class="control-btn primary">Отправить</button>
+                </div>
+            </div>
+
+
+            <input type="file" id="bg-image-input" accept="image/*" style="display: none;">
+            <input type="color" id="bg-color-picker" value="#FFFFFF" style="display: none;">
+        </div>
+    </div>        
+</body>
+</html>

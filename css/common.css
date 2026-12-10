@@ -1,0 +1,196 @@
+body {
+    background-image: url('../src/fon.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    flex: 1;
+}
+
+html, body {
+    height: 100%; /* Устанавливаем высоту для html и body */
+    margin: 0; /* Убираем отступы */
+    display: flex;
+    flex-direction: column; /* Страница будет располагаться по вертикали */
+}
+
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #fff;
+    min-width: 200px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+    /* Жирный шрифт для всех элементов внутри выпадающего списка */
+    .dropdown-content a {
+        color: black;
+        padding: 8px 12px;
+        text-decoration: none;
+        display: block;
+        font-weight: bold;
+    }
+
+        /* Убираем жирный шрифт только для элемента "Печать фотографий" */
+        .dropdown-content a.no-bold {
+            font-weight: normal;
+        }
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Стиль для вложенного выпадающего списка */
+.sub-dropdown {
+    position: relative;
+}
+
+.sub-dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 200px;
+    top: 0;
+    left: 100%;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 2;
+}
+
+    .sub-dropdown-content a {
+        color: black;
+        padding: 8px 12px;
+        text-decoration: none;
+        display: block;
+        font-weight: bold;
+    }
+
+.sub-dropdown:hover .sub-dropdown-content {
+    display: block;
+}
+
+/* Основные стили для заголовка и кнопок */
+.main-header {
+    background-color: rgb(24 25 29 / 90%);
+    /*    padding: 15px 20px;*/
+    padding: 20px 40px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.menu-btn {
+    /*    padding: 8px 15px;*/
+    padding: 10px 20px;
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.login-btn {
+    /*    padding: 8px 15px;*/
+    background-color: #f0f0f0;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    color: black;
+}
+    .login-btn:hover {
+        background-color: #f0f0f0;
+        color: black;
+    }
+
+.cart-icon {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.search-container {
+    flex: 1;
+    padding: 0 30px;
+}
+
+.search-container input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.icons {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.logo {
+    flex: 0 1 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo-icon {
+    max-width: 150px;
+    height: auto;
+    width: 100%;
+}
+
+
+footer {
+    margin-top: auto; /* Фиксирует футер внизу страницы */
+    background-color: rgb(24 25 29 / 90%);
+    padding: 20px 0;
+    text-align: center;
+    font-size: 14px;
+    color: #d3d3d3;
+    /*    border-top: 1px solid #ddd;*/
+}
+
+
+    footer nav {
+        margin-bottom: 15px; /* Отступ снизу для навигации */
+    }
+
+        footer nav ul {
+            list-style: none; /* Убираем маркеры у списка */
+            padding: 0; /* Убираем отступы */
+        }
+
+            footer nav ul li {
+                display: inline-block; /* Выводим элементы навигации в одну строку */
+                margin: 0 15px; /* Отступы между пунктами */
+            }
+
+                footer nav ul li a {
+                    text-decoration: none; /* Убираем подчеркивание */
+                    color: #d3d3d3; /* Цвет ссылок */
+                    font-weight: bold; /* Полужирный шрифт */
+                }
+
+                    footer nav ul li a:hover {
+                        color: #007bff; /* Цвет при наведении на ссылку */
+                    }
+
+    footer p {
+        margin: 5px 0; /* Отступы для параграфов */
+        font-size: 14px; /* Размер шрифта для контактной информации */
+    }

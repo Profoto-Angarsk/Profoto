@@ -1,0 +1,367 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../src/logo2234.png">
+    <link rel="stylesheet" href="css/common.css?v=2">
+    <link rel="stylesheet" href="css/scan.css?v=2">
+    <title>Профото — Сеть фотосалонов в Ангарске - Печать документов</title>
+    
+</head>
+<body>
+    <header class="main-header">
+        <div class="top-bar">
+            <!-- Логотип -->
+            <div class="logo">
+                <a href="/">
+                    <img class="logo-icon" src="../src/logo.png" />
+                </a>
+            </div>
+            
+            <!-- Ссылка "О нас" (после логотипа, перед услугами) -->
+            <div class="about-link">
+                <a href="about.html">О нас</a>
+            </div>
+            
+            <!-- Каталог "Оказываемые услуги" -->
+            <div class="dropdown">
+                <button class="menu-btn">☰ Оказываемые услуги</button>
+                <div class="dropdown-content">
+                    <a href="/foto.html">Печать фотографий</a>
+                    <a href="/scan.html">Копирование/распечатка документов</a>
+                    <a href="/dvd.html">Печать на сувенирной продукции</a>
+                    <a href="/tshirt_page.html">Печать баннеров</a>
+                    <a href="/vizitka_page.html">Фото на документы</a>
+                </div>
+            </div>
+
+            <div class="dropdown1">
+                <button class="menu-btn1">☰ Конструкторы и редакторы</button>
+                <div class="dropdown-content">
+                    <!--a href="/editor_vizitok.html">Конструктор визиток</a-->
+                    <a href="/tshirt.html">Конструктор футболок</a>
+                    <a href="/editor.html">Редактор фото</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="content-wrapper">
+        <!-- Левая колонка - объединяем галерею и описание -->
+        <div class="left-column">
+            <div class="gallery">
+                <div class="main-image-container">
+                    <img src="src/scan1.jpg" alt="Основное изображение" class="main-image" id="main-image">
+                    <div class="arrow arrow-left" onclick="prevImage()">❮</div>
+                    <div class="arrow arrow-right" onclick="nextImage()">❯</div>
+                </div>
+                <div class="thumbnail-container" id="thumbnail-container">
+                    <!-- Миниатюры будут добавлены через JavaScript -->
+                </div>
+            </div>
+
+            <!-- Таблица с 24 строками, заголовком и объединёнными ячейками -->
+            <div class="pricing-table">
+                <div class="table-header-title"> Прейскурант цен на копирование/распечатку документов</div>
+                <table>
+                    <thead>
+                        <tr class="merged-row">
+                            <td colspan="2"><strong> Копирование/Распечатка документов формат А4</strong></td>
+                        </tr>
+                        <tr>
+                            <th>Чёрно-белое</th>
+                            <th>Цена</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Копия/Распечатка текста/Раскраска</td>
+                            <td>10 ₽/лист</td>
+                        </tr>
+                        <tr>
+                            <td>Копия паспорта (лицевая, прописка), св-во о рождении, св-во о браке и т.д.</td>
+                            <td>20 ₽/лист</td>
+                        </tr>
+                        <tr>
+                            <td>Копия/Распечатка текста + графических объектов и картинок до 25%</td>
+                            <td>20 ₽/лист</td>
+                        </tr>
+                        <tr>
+                            <td>Копия/Распечатка текста + графических объектов и картинок от 25% до 50%</td>
+                            <td>25 ₽/лист</td>
+                        </tr>
+                        <tr>
+                            <td>Копия/Распечатка текста + графических объектов и картинок свыше 50%</td>
+                            <td>30 ₽/лист</td>
+                        </tr>
+                        
+                        <!-- Новая строка-заголовок после строки "свыше 50%" -->
+                        <tr>
+                            <th>Цветное</th>
+                            <th>Цена</th>
+                        </tr>
+                        
+                        <!-- Дополнительные строки для чёрно-белого копирования -->
+                        <tr>
+                            <td>Копия/Распечатка текста</td>
+                            <td>20 ₽/лист</td>
+                        </tr>
+                        <tr>
+                            <td>Копия/Распечатка текста + графических объектов и картинок до 25%</td>
+                            <td>25 ₽/лист</td>
+                        </tr>
+                        <tr>
+                            <td>Копия/Распечатка текста + графических объектов и картинок от 25% до 50% </td>
+                            <td>30 ₽/лист</td>
+                        </tr>
+                        <tr>
+                            <td>Копия/Распечатка текста + графических объектов и картинок свыше 50% </td>
+                            <td>35 ₽/лист</td>
+                        </tr>
+                        <tr>
+                            <td>Распечатка грамот, дипломов (плотная бумага) </td>
+                            <td>60 ₽/лист</td>
+                        </tr>
+
+                        <!-- Строка 8 - объединённая -->
+                        <tr class="merged-row">
+                            <td colspan="2"><strong>Копирование/Распечатка документов формат А3</strong></td>
+                        </tr>
+                        <tr>
+                            <th>Черно-белое</th>
+                            <th>Цена</th>
+                        </tr>
+                        <tr>
+                            <td>Копия/Распечатка текста (план, схема)</td>
+                            <td>35 ₽/лист</td>
+                        </tr>
+                        <tr>
+                            <td>Копия/Распечатка текста + графических объектов и картинок до 25%</td>
+                            <td>40 ₽/лист</td>
+                        </tr>
+                        <tr>
+                            <td>Копия/Распечатка текста + графических объектов и картинок от 25% до 50%</td>
+                            <td>60 ₽/лист</td>
+                        </tr>
+                        <tr>
+                            <td>Копия/Распечатка текста + графических объектов и картинок свыше 50%</td>
+                            <td>90 ₽/лист</td>
+                        </tr>
+                        
+                        <tr>
+                            <th>Цветное</th>
+                            <th>Цена</th>
+                        </tr>
+                        <tr>
+                            <td>Копия/Распечатка текста (план, схема)</td>
+                            <td>50 ₽/лист</td>
+                        </tr>
+                        <tr>
+                            <td>Копия/Распечатка текста + графических объектов и картинок до 25%</td>
+                            <td>60 ₽/лист</td>
+                        </tr>
+                        <tr>
+                            <td>Копия/Распечатка текста + графических объектов и картинок от 25% до 50%</td>
+                            <td>65 ₽/лист</td>
+                        </tr>
+                        <tr>
+                            <td>Копия/Распечатка текста + графических объектов и картинок свыше 50%</td>
+                            <td>100 ₽/лист</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+
+        </div>
+
+        <!-- Калькулятор стоимости -->
+        <div class="calculator">
+            <h2>Калькулятор расчета стоимости</h2>
+            
+            <div class="price" id="price-display">Стоимость заказа: 10 ₽</div>
+            
+            <div class="section">
+                <div class="section-title">Формат документа:</div>
+                <div class="radio-group">
+                    <label><input type="radio" name="format" value="a4" checked> А4</label>
+                    <label><input type="radio" name="format" value="a3"> А3</label>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">Цвет копирования:</div>
+                <div class="radio-group">
+                    <label><input type="radio" name="color" value="bw" checked> Чёрно-белое</label>
+                    <label><input type="radio" name="color" value="color"> Цветное</label>
+                </div>
+            </div>
+            
+            <div id="document-type-a4-bw" class="section" style="display: none;">
+                <div class="section-title">Тип документа для распечатки:</div>
+                <div class="document-type-group">
+                    <label class="document-type-option">
+                        <input type="radio" name="document_type_a4_bw" value="copy"> Копия/Распечатка текста/Раскраска
+                    </label>
+                    <label class="document-type-option">
+                        <input type="radio" name="document_type_a4_bw" value="coloring"> Копия паспорта (лицевая, прописка), св-во о рождении, св-во о браке и т.д
+                    </label>
+                    <label class="document-type-option">
+                        <input type="radio" name="document_type_a4_bw" value="paper"> Копия/Распечатка текста + графических объектов и картинок до 25%
+                    </label>
+                    <label class="document-type-option">
+                        <input type="radio" name="document_type_a4_bw" value="tablet"> Копия/Распечатка текста + графических объектов и картинок от 25% до 50% 
+                    </label>
+                    <label class="document-type-option">
+                        <input type="radio" name="document_type_a4_bw" value="banana"> Копия/Распечатка текста + графических объектов и картинок свыше 50%
+                    </label>
+                </div>
+            </div>
+            
+            <div id="document-type-a4-color" class="section" style="display: none;">
+                <div class="section-title">Тип документа для распечатки:</div>
+                <div class="document-type-group">
+                    <label class="document-type-option">
+                        <input type="radio" name="document_type_a4_color" value="copy"> Копия/Распечатка текста
+                    </label>
+                    <label class="document-type-option">
+                        <input type="radio" name="document_type_a4_color" value="coloring"> Копия/Распечатка текста + графических объектов и картинок до 25%
+                    </label>
+                    <label class="document-type-option">
+                        <input type="radio" name="document_type_a4_color" value="paper"> Копия/Распечатка текста + графических объектов и картинок от 25% до 50% 
+                    </label>
+                    <label class="document-type-option">
+                        <input type="radio" name="document_type_a4_color" value="tablet"> Копия/Распечатка текста + графических объектов и картинок свыше 50%
+                    </label>
+                     <label class="document-type-option">
+                        <input type="radio" name="document_type_a4_color" value="banana"> Распечатка грамот, дипломов (плотная бумага)
+                    </label>
+                </div>
+            </div>
+            
+            <div id="document-type-a3-bw" class="section" style="display: none;">
+                <div class="section-title">Тип документа для распечатки:</div>
+                <div class="document-type-group">
+                    <label class="document-type-option">
+                        <input type="radio" name="document_type_a3_bw" value="copy"> Копия/Распечатка текста (план, схема)
+                    </label>
+                    <label class="document-type-option">
+                        <input type="radio" name="document_type_a3_bw" value="coloring"> Копия/Распечатка текста + графических объектов и картинок до 25%
+                    </label>
+                    <label class="document-type-option">
+                        <input type="radio" name="document_type_a3_bw" value="paper"> Копия/Распечатка текста + графических объектов и картинок от 25% до 50%
+                    </label>
+                    <label class="document-type-option">
+                        <input type="radio" name="document_type_a3_bw" value="tablet"> Копия/Распечатка текста + графических объектов и картинок свыше 50%
+                    </label>
+                </div>
+            </div>
+            
+            <div id="document-type-a3-color" class="section" style="display: none;">
+                <div class="section-title">Тип документа для распечатки:</div>
+                <div class="document-type-group">
+                    <label class="document-type-option">
+                        <input type="radio" name="document_type_a3_color" value="copy"> Копия/Распечатка текста (план, схема)
+                    </label>
+                    <label class="document-type-option">
+                        <input type="radio" name="document_type_a3_color" value="coloring"> Копия/Распечатка текста + графических объектов и картинок до 25%
+                    </label>
+                    <label class="document-type-option">
+                        <input type="radio" name="document_type_a3_color" value="paper"> Копия/Распечатка текста + графических объектов и картинок от 25% до 50%
+                    </label>
+                    <label class="document-type-option">
+                        <input type="radio" name="document_type_a3_color" value="tablet"> Копия/Распечатка текста + графических объектов и картинок свыше 50%
+                    </label>
+                </div>
+            </div>
+            
+            <div class="section">
+                <div class="section-title">Количество копий:</div>
+                <input type="number" id="copies-input" value="1" min="1">
+            </div>
+            
+            <div class="section">
+                <div class="section-title">Страниц в документе:</div>
+                <input type="number" id="pages-input" value="1" min="1">
+            </div>
+        </div>
+    </div>
+
+    <script src="js/scan.js"></script>
+    
+    <footer class="new-footer">
+        <div class="footer-container">
+            <div class="addresses-section">
+                <div class="addresses-title">Наши филиалы</div>
+                <div class="address-grid">
+                    <div class="address-card">
+                        <div class="address-text">📍 ТЦ «Раума плюс»</div>
+                        <div class="address-details">
+                            <p>г. Ангарск, 182 кв-л, д.12</p>
+                            <p>📞 <a>Телефон: 8 (901) 668-10-80</a></p>
+                            <p>✉️ <a >E-mail: 38foto@bk.ru</a></p>
+                        </div>
+                    </div>
+                    <div class="address-card">
+                        <div class="address-text">📍 ТЦ «Алиса»</div>
+                        <div class="address-details">
+                            <p>г. Ангарск, Б кв-л, д.3</p>
+                            <p>📞 <a>Телефон: 8 (901) 668-18-08</a></p>
+                            <p>✉️ <a>E-mail: 138foto@bk.ru</a></p>
+                        </div>
+                    </div>
+                    <div class="address-card">
+                        <div class="address-text">📍 Профото</div>
+                        <div class="address-details">
+                            <p>г. Ангарск, 7-й мкр-н, д.14</p>
+                            <p>📞 <a>Телефон: 8 (901) 668-18-80</a></p>
+                            <p>✉️ <a>E-mail: 238foto@bk.ru</a></p>
+                        </div>
+                    </div>
+                    <div class="address-card">
+                        <div class="address-text">📍 ТЦ «Пальмира»</div>
+                        <div class="address-details">
+                            <p>г. Ангарск, 76 кв-л, д.13</p>
+                            <p>📞 <a>Телефон: 8 (901) 668-03-08</a></p>
+                            <p>✉️ <a>E-mail: 338foto@bk.ru</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="social-section">
+                <div class="social-title">Мы в соцсетях</div>
+                <div class="social-icons">
+                    <a href="https://max.ru/join/NPeooDxaeYGBa8J0hgN04gu9VikHnD_PDJ7GKuTU6Kc" target="_blank" class="social-icon" title="MAX">
+                        <img src="src/max23.jpg" alt="MAX">
+                    </a>
+                    <a href="https://t.me/PROFOTOLife38" target="_blank" class="social-icon" title="Telegram">
+                        <img src="src/telega23.jpg" alt="Telegram">
+                    </a>
+                    <a href="https://vk.ru/profoto38" target="_blank" class="social-icon" title="VK">
+                        <img src="src/wk23.jpg" alt="VK">
+                    </a>
+                </div>
+                <div class="qr-codes">
+                    <a target="_blank" class="qr-item">
+                        <img src="src/MaxQr.png" alt="QR-код Max">
+                        <p>Max</p>
+                    </a>
+                    <a target="_blank" class="qr-item">
+                        <img src="src/telegram.jpg" alt="QR-код Telegram">
+                        <p>Telegram</p>
+                    </a>
+                    <a target="_blank" class="qr-item">
+                        <img src="src/VK23.png" alt="QR-код VK">
+                        <p>VK</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Профото. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>

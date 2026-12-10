@@ -1,0 +1,404 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профото — Сеть фотосалонов в Ангарске - Широкоформатная печать</title>
+    <link rel="icon" type="image/png" href="../src/logo2234.png">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/tshirt_page.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="top-bar">
+            <!-- Логотип -->
+            <div class="logo">
+                <a href="/">
+                    <img class="logo-icon" src="../src/logo.png" />
+                </a>
+            </div>
+            
+            <!-- Ссылка "О нас" (после логотипа, перед услугами) -->
+            <div class="about-link">
+                <a href="about.html">О нас</a>
+            </div>
+            
+            <!-- Каталог "Оказываемые услуги" -->
+            <div class="dropdown">
+                <button class="menu-btn">☰ Оказываемые услуги</button>
+                <div class="dropdown-content">
+                    <a href="/foto.html">Печать фотографий</a>
+                    <a href="/scan.html">Копирование/распечатка документов</a>
+                    <a href="/dvd.html">Печать на сувенирной продукции</a>
+                    <a href="/tshirt_page.html">Печать баннеров</a>
+                    <a href="/vizitka_page.html">Фото на документы</a>
+                </div>
+            </div>
+
+            <div class="dropdown1">
+                <button class="menu-btn1">☰ Конструкторы и редакторы</button>
+                <div class="dropdown-content">
+                    <!--a href="/editor_vizitok.html">Конструктор визиток</a-->
+                    <a href="/tshirt.html">Конструктор футболок</a>
+                    <a href="/editor.html">Редактор фото</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="content-wrapper">
+        <div class="left-column">
+            <div class="gallery-container">
+                <section class="gallery">
+                    <div class="main-image-container">
+                        <div class="nav-arrows">
+                            <img src="src/banner1.jpg" alt="Основная фотография" class="main-image" id="main-image">
+                            <div class="arrow arrow-left" onclick="prevImage()">❮</div>
+                            <div class="arrow arrow-right" onclick="nextImage()">❯</div>
+                        </div>
+                    </div>
+                    <div class="thumbnail-container" id="thumbnail-container"></div>
+                </section>
+           
+           <div class="pricing-table">
+                <div class="table-header-title"> Широкоформатная полноцветная печать</div>
+                <table>
+                    <thead>
+                        <tr class="merged-row">
+                            <td colspan="3"><strong> Печать баннеров</strong></td>
+                        </tr>
+                        <tr>
+                            <th>Наименование материала</th>
+                            <th>Цена В Руб./м2</th>
+                            <th>Цена В Руб (3x6м)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Баннер Китай 300 гр/м</td>
+                            <td>310</td>
+                            <td>4500</td>
+                        </tr>
+                        <tr>
+                            <td>Баннер Корея 440 гр/м</td>
+                            <td>420</td>
+                            <td>6500</td>
+                        </tr>
+                        <tr>
+                            <td>Пленка Самоклеющаяся </td>
+                            <td>470</td>
+                            <td>5450</td>
+                        </tr>
+                        <tr>
+                            <td>Пленка Перфорированная</td>
+                            <td>550</td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>Бумага Постерная 140 гр/м </td>
+                            <td>390 ₽/шт</td>
+                            <td></td>
+                        </tr>
+                    
+                        <!-- Строка 8 - объединённая -->
+                        <tr class="merged-row">
+                            <td colspan="2"><strong>Дополнительные услуги</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td>Пробивка люверсов</td>
+                            <td>30₽/1ШТ</td>
+                        </tr>
+                        <tr>
+                            <td>Склейка баннера</td>
+                            <td>До 25М.КВ.-100Р; Свыше 25М.КВ.-150</td>
+                        </tr>
+                        <tr>
+                            <td>Проклейка края баннера  </td>
+                            <td>60 ₽/М.П</td>
+                        </tr>
+
+                        <tr>
+                            <td>Защитная ламинация изображений пленка самоклеющаяся  </td>
+                            <td>500 ₽/М.КВ</td>
+                        </tr>
+                        <tr>
+                            <td>Ветровой клапан уст.через 1-1.5м.  </td>
+                            <td>50 ₽/ШТ/td>
+                        </tr>
+                        <tr>
+                            <td>Резка плоттером  </td>
+                            <td>3900Р/М.КВ. ;30Р П.М.</td>
+                        </tr>
+                        <tr>
+                            <td>Карман ПЭТ А5  </td>
+                            <td>160₽</td>
+                        </tr>
+                        <tr>
+                            <td>Карман ПЭТ А4  </td>
+                            <td>280₽</td>
+                        </tr>
+                        <tr>
+                            <td>Карман ПЭТ А3  </td>
+                            <td>540₽</td>
+                        </tr>
+
+                        <tr class="merged-row">
+                            <td colspan="2"><strong>Монтаж</strong></td>
+                        </tr>
+                        <tr>
+                            <td>Минимальная стоимость  </td>
+                            <td>1200</td>
+                        </tr>
+                        <tr>
+                            <td>Монтаж баннера 3x6</td>
+                            <td>3200</td>
+                        </tr>
+                        <tr>
+                            <td>Монтаж баннера 3x6 с вышкой  </td>
+                            <td>3200</td>
+                        </tr>
+                        <tr>
+                            <td>Монтаж баннера на скобы/веревку  </td>
+                            <td>170Р/П.М.</td>
+                        </tr>
+                        <tr>
+                            <td>Монтаж баннера на саморезы  </td>
+                            <td>200Р/П.М.</td>
+                        </tr>
+                        <tr>
+                            <td>Демонтаж баннера  </td>
+                            <td>от 800Р</td>
+                        </tr>
+                        <tr>
+                            <td>Проклейка пленки  </td>
+                            <td>550Р.КВ.М.</td>
+                        </tr>
+                        <tr>
+                            <td>Каркас металлический  </td>
+                            <td>620Р. КВ.М.</td>
+                        </tr>
+                        <tr>
+                            <td>Каркас дерево  </td>
+                            <td>470Р. КВ.М.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+           
+           
+
+           
+            </div>
+        </div>
+
+        <!-- Калькулятор стоимости с выбором размера -->
+        <div class="calculator">
+            <h2>Калькулятор расчета стоимости</h2>
+
+            <div class="price" id="price-display-custom">Стоимость заказа:</div>
+
+            <div class="section">
+                <div class="section-title">Наименование материала:</div>
+                <div>
+                    <label class="paper-option">
+                        <input type="radio" name="paper_type" value="banner_china" checked> Баннер Китай 300 гр/м
+                    </label>
+                    <label class="paper-option">
+                        <input type="radio" name="paper_type" value="banner_korea"> Баннер Корея 440 гр/м
+                    </label>
+                    <label class="paper-option">
+                        <input type="radio" name="paper_type" value="banner_cast"> Баннер Литой 520 гр/м
+                    </label>
+                    <label class="paper-option">
+                        <input type="radio" name="paper_type" value="self_adhesive"> Пленка Самоклеющаяся
+                    </label>
+                    <label class="paper-option">
+                        <input type="radio" name="paper_type" value="perforated"> Пленка Перфорированная
+                    </label>
+                    <label class="paper-option">
+                        <input type="radio" name="paper_type" value="poster"> Бумага Постерная 140 гр/м
+                    </label>
+                </div>
+            </div>
+            
+            <!-- Галочка для баннеров стандартных размеров -->
+            <div class="section" id="banner-standard-section">
+                <div class="banner-checkbox-wrapper">
+                    <label class="banner-checkbox-label">
+                        <input type="checkbox" id="banner-standard-checkbox">
+                        <span class="banner-checkbox-text">Баннер стандартного размера (3x6М)</span>
+                    </label>
+                    <div class="banner-info" id="banner-info" style="display: none;">
+                        ⚡ Фиксированный размер 3×6 м
+                    </div>
+                </div>
+                <div class="banner-discount-info" id="banner-discount-info">
+                    <span class="discount-badge">🔥 СКИДКА!</span>
+                    <span class="discount-text">На баннеры стандартного размера 3×6 м действует специальная цена!</span>
+                </div>
+            </div>
+            
+            <div class="section">
+                <div class="section-title">Введите размеры (в метрах):</div>
+                <div class="dimension-inputs">
+                    <div class="dimension-field">
+                        <label>Длина (м)</label>
+                        <input type="number" id="length-input" step="0.01" min="0.01" value="1.0" placeholder="1.00">
+                    </div>
+                    <div class="dimension-field">
+                        <label>Ширина (м)</label>
+                        <input type="number" id="width-input" step="0.01" min="0.01" value="1.0" placeholder="1.00">
+                    </div>
+                </div>
+                <div class="area-info" id="area-info">Площадь: 1.00 м²</div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">Количество баннеров:</div>
+                <input type="number" id="quantity-input" value="1" min="1" class="quantity-input">
+            </div>
+
+            <!-- Дополнительные услуги -->
+            <div class="section">
+                <div class="section-title">Дополнительные услуги:</div>
+                
+                <!-- Пробивка люверсов -->
+                <div class="service-item">
+                    <label class="service-checkbox">
+                        <input type="checkbox" id="service-grommets" class="service-check">
+                        <span>Пробивка люверсов</span>
+                    </label>
+                    <div class="service-quantity" id="grommets-quantity-block" style="display: none;">
+                        <label>Количество люверсов: </label>
+                        <input type="number" id="grommets-count" min="1" value="1" class="service-input">
+                        <span class="service-price-info">(30 ₽/шт)</span>
+                    </div>
+                </div>
+
+                <!-- Склейка баннера -->
+                <div class="service-item">
+                    <label class="service-checkbox">
+                        <input type="checkbox" id="service-gluing" class="service-check">
+                        <span>Склейка баннера</span>
+                    </label>
+                    <div class="service-info" id="gluing-info" style="display: none;">
+                        <span class="service-price-info" id="gluing-price-info">(до 25 м²: 100 ₽, свыше 25 м²: 150 ₽)</span>
+                    </div>
+                </div>
+
+                <!-- Защитная ламинация -->
+                <div class="service-item">
+                    <label class="service-checkbox">
+                        <input type="checkbox" id="service-lamination" class="service-check">
+                        <span>Защитная ламинация изображений пленка самоклеющаяся</span>
+                    </label>
+                    <div class="service-info" id="lamination-info" style="display: none;">
+                        <span class="service-price-info">(500 ₽/м²)</span>
+                    </div>
+                </div>
+
+                <!-- Ветровой клапан -->
+                <div class="service-item">
+                    <label class="service-checkbox">
+                        <input type="checkbox" id="service-wind-valve" class="service-check">
+                        <span>Ветровой клапан уст. через 1-1.5м</span>
+                    </label>
+                    <div class="service-quantity" id="wind-valve-quantity-block" style="display: none;">
+                        <label>Количество клапанов: </label>
+                        <input type="number" id="wind-valve-count" min="1" value="1" class="service-input">
+                        <span class="service-price-info">(50 ₽/шт)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Блок для отображения детализации услуг -->
+            <div class="services-details" id="services-details" style="display: none;">
+                <div class="services-details-title">Дополнительные услуги:</div>
+                <div id="services-list"></div>
+            </div>
+
+            <!-- Примечание о дополнительных услугах -->
+            <div class="services-note">
+                *В калькуляторе указаны не все дополнительные услуги, для более подробной информации вы можете посмотреть прайс или обратиться к сотрудникам фотосалонов
+            </div>
+        </div>
+    </div>
+
+    <footer class="new-footer">
+        <div class="footer-container">
+            <div class="addresses-section">
+                <div class="addresses-title">Наши филиалы</div>
+                <div class="address-grid">
+                    <div class="address-card">
+                        <div class="address-text">📍 ТЦ «Раума плюс»</div>
+                        <div class="address-details">
+                            <p>г. Ангарск, 182 кв-л, д.12</p>
+                            <p>📞 <a>Телефон: 8 (901) 668-10-80</a></p>
+                            <p>✉️ <a >E-mail: 38foto@bk.ru</a></p>
+                        </div>
+                    </div>
+                    <div class="address-card">
+                        <div class="address-text">📍 ТЦ «Алиса»</div>
+                        <div class="address-details">
+                            <p>г. Ангарск, Б кв-л, д.3</p>
+                            <p>📞 <a>Телефон: 8 (901) 668-18-08</a></p>
+                            <p>✉️ <a>E-mail: 138foto@bk.ru</a></p>
+                        </div>
+                    </div>
+                    <div class="address-card">
+                        <div class="address-text">📍 Профото</div>
+                        <div class="address-details">
+                            <p>г. Ангарск, 7-й мкр-н, д.14</p>
+                            <p>📞 <a>Телефон: 8 (901) 668-18-80</a></p>
+                            <p>✉️ <a>E-mail: 238foto@bk.ru</a></p>
+                        </div>
+                    </div>
+                    <div class="address-card">
+                        <div class="address-text">📍 ТЦ «Пальмира»</div>
+                        <div class="address-details">
+                            <p>г. Ангарск, 76 кв-л, д.13</p>
+                            <p>📞 <a>Телефон: 8 (901) 668-03-08</a></p>
+                            <p>✉️ <a>E-mail: 338foto@bk.ru</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="social-section">
+                <div class="social-title">Мы в соцсетях</div>
+                <div class="social-icons">
+                    <a href="https://max.ru/join/NPeooDxaeYGBa8J0hgN04gu9VikHnD_PDJ7GKuTU6Kc" target="_blank" class="social-icon" title="MAX">
+                        <img src="src/max23.jpg" alt="MAX">
+                    </a>
+                    <a href="https://t.me/PROFOTOLife38" target="_blank" class="social-icon" title="Telegram">
+                        <img src="src/telega23.jpg" alt="Telegram">
+                    </a>
+                    <a href="https://vk.ru/profoto38" target="_blank" class="social-icon" title="VK">
+                        <img src="src/wk23.jpg" alt="VK">
+                    </a>
+                </div>
+                <div class="qr-codes">
+                    <a target="_blank" class="qr-item">
+                        <img src="src/MaxQr.png" alt="QR-код Max">
+                        <p>Max</p>
+                    </a>
+                    <a target="_blank" class="qr-item">
+                        <img src="src/telegram.jpg" alt="QR-код Telegram">
+                        <p>Telegram</p>
+                    </a>
+                    <a target="_blank" class="qr-item">
+                        <img src="src/VK23.png" alt="QR-код VK">
+                        <p>VK</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Профото. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="js/tshirt_page.js"></script>
+</body>
+</html>
