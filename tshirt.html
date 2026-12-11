@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Профото — Сеть фотосалонов в Ангарске - Дизайнер футболок</title>
+    <link rel="icon" type="image/png" href="src/logo2234.png">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script>
+    <link rel="stylesheet" href="css/tshirt.css?v=2">
+    <script src="js/tshirt.js"></script>
+</head>
+<body>
+    <div class="designer-container">
+        <h1>Дизайнер футболок</h1>
+        <a href="index.html" style="
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #0066cc;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            text-align: center;
+            font-weight: bold;
+            transition: background-color 0.3s;
+            margin-bottom: 10px;
+        "
+           onmouseover="this.style.backgroundColor='#004a99';"
+           onmouseout="this.style.backgroundColor='#0066cc';">
+            Вернуться на главную
+        </a>
+
+        <div class="instructions">
+            <p>1. Загрузите ваше изображение</p>
+            <p>2. Перетащите его на футболку</p>
+            <p>3. Настройте размер и поворот</p>
+            <p>4. Сохраните готовый дизайн</p>
+        </div>
+
+        <div class="controls">
+            <input type="file" id="image-upload" accept="image/*">
+
+            <div class="control-group">
+                <label for="image-width">Ширина (см):</label>
+                <input type="number" id="image-width" min="1" value="10">
+            </div>
+
+            <div class="control-group">
+                <label for="image-height">Высота (см):</label>
+                <input type="number" id="image-height" min="1" value="15">
+            </div>
+
+            <div class="control-group">
+                <label for="image-rotation">Поворот (°):</label>
+                <div class="rotation-controls">
+                    <input type="number" id="image-rotation" min="0" max="360" value="0">
+                    <div class="rotation-buttons">
+                        <button id="rotate-left">↶</button>
+                        <button id="rotate-right">↷</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="t-shirt-container">
+            <img id="t-shirt-template" src="src/pered.png" alt="Шаблон футболки">
+            <!-- Изображения для передней и задней части -->
+            <img id="user-image-front" class="user-image" style="display: none;">
+            <img id="user-image-back" class="user-image" style="display: none;">
+        </div>
+
+        <div style="text-align: center; margin-top: 20px;">
+            <button id="front-view">Вид спереди</button>
+            <button id="back-view">Вид сзади</button>
+            <button id="save-design">Сохранить дизайн</button>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</body>
+</html>
